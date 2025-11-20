@@ -12,7 +12,7 @@ while True:
     7.logout
     ''')
     ch=int(input("enter your choice: "))
-    if ch==1:
+    if c
         name=input("Name: ")
         email=input("Email: ")
         if email.endswith("@gmail.com"):
